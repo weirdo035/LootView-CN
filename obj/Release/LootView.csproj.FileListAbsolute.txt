@@ -1,0 +1,16 @@
+D:\LootView_CN\LootView-main\bin\Release\LootView.deps.json
+D:\LootView_CN\LootView-main\bin\Release\LootView.dll
+D:\LootView_CN\LootView-main\obj\Release\LootView.csproj.AssemblyReference.cache
+D:\LootView_CN\LootView-main\obj\Release\LootView.GeneratedMSBuildEditorConfig.editorconfig
+D:\LootView_CN\LootView-main\obj\Release\LootView.AssemblyInfoInputs.cache
+D:\LootView_CN\LootView-main\obj\Release\LootView.AssemblyInfo.cs
+D:\LootView_CN\LootView-main\obj\Release\LootView.csproj.CoreCompileInputs.cache
+D:\LootView_CN\LootView-main\obj\Release\LootView.dll
+D:\下载\LootView-CN-main\bin\Release\LootView.deps.json
+D:\下载\LootView-CN-main\bin\Release\LootView.dll
+D:\下载\LootView-CN-main\obj\Release\LootView.csproj.AssemblyReference.cache
+D:\下载\LootView-CN-main\obj\Release\LootView.GeneratedMSBuildEditorConfig.editorconfig
+D:\下载\LootView-CN-main\obj\Release\LootView.AssemblyInfoInputs.cache
+D:\下载\LootView-CN-main\obj\Release\LootView.AssemblyInfo.cs
+D:\下载\LootView-CN-main\obj\Release\LootView.csproj.CoreCompileInputs.cache
+D:\下载\LootView-CN-main\obj\Release\LootView.dll

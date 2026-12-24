@@ -1,0 +1,17 @@
+[
+  {
+    "Author": "weirdo035",
+    "Name": "LootView 汉化版",
+    "Description": "LootView 的简体中文汉化版本",
+    "InternalName": "LootView",
+    "AssemblyVersion": "1.6.9.0",
+    "RepoUrl": "https://github.com//weirdo035/LootView-CN",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Punchline": "实时战利品追踪器（简体中文）",
+    "IsHide": false,
+    "DownloadLinkInstall": "https://github.com/weirdo035/LootView-CN/blob/main/LootView-CN.zip",
+    "DownloadLinkUpdate": "https://github.com/weirdo035/LootView-CN/blob/main/LootView-CN.zip",
+    "LastUpdate": "1700000000"
+  }
+]

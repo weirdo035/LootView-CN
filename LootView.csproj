@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <AssemblyTitle>LootView</AssemblyTitle>
+    <Product>LootView</Product>
+    <Copyright>Copyright © GitHixy 2025</Copyright>
+    <AssemblyVersion>1.6.9.0</AssemblyVersion>
+    <FileVersion>1.6.9.0</FileVersion>
+    <InformationalVersion>1.6.9</InformationalVersion>
+    <Description>LootView 是一款面向你与队友的实时战利品追踪器，内置永久历史记录与详细统计。
+
+功能特色
+
+支持所有客户端语言：英语、日语、德语和法语。
+
+- 实时悬浮窗：列出每件掉落物的图标、稀有度、数量、获得者及获得时间。
+- 估算战利品市场价值，通过 Universalis 按你所在主服务器定价。
+- 悬浮窗旁的货币抽屉：显示你持有的所有货币、上限及每周神典石限制。
+- 其他玩家给予你赞美时在屏幕上显示横幅。
+- 掷骰期间出现的需求/贪婪面板：显示每件物品的剩余时间、各人的需求/贪婪/放弃、谁还在犹豫以及最终赢家。可直接在面板中掷骰，并隐藏游戏原生的战利品窗口。
+- 已拥有的收藏品（宠物、坐骑、乐谱、九宫幻卡、动作、发型、肖像框）会在图标上显示标记。
+- 详细的物品提示框：包含物品等级、职业、属性、加成、魔晶石孔位与市场价格。
+- 地下城、讨伐战和大型任务的战利品表——支持当前所在副本或任意搜索的副本。
+- 可搜索的历史记录：支持按物品名称、稀有度、区域、高品质（HQ）和获得者筛选。
+- 统计功能：稀有度分布、热门区域、每日与每小时活动、连续游玩记录及周期对比。
+- 副本追踪器：记录下本次数、通关时间、每场获得物品数及个人最佳成绩。
+- 随时可导出为 JSON 或 CSV。
+
+快速上手
+
+输入 /lv 打开追踪器，输入 /lv config 打开设置。也可通过服务器信息栏打开。
+右键点击任意物品可试穿、查询资料、复制名称或加入黑名单。
+遇到错误或有想法？在 设置 &gt; 诊断 中可复制报告并打开 GitHub 问题页面，或前往 Discord 讨论：https://discord.gg/9kjUjWDBkJ
+
+隐私说明
+
+你的历史记录仅保存在本地 Dalamud 配置文件夹中，绝不上传。市场价格来自 universalis.app，战利品表来自 garlandtools.org；这两类请求仅发送物品或副本 ID。可在设置中关闭价格查询。</Description>
+  </PropertyGroup>
+</Project>
